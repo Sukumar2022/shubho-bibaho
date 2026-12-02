@@ -67,7 +67,7 @@ export default function App() {
           <Banner2
             personName="সোমা"
             sideLabel="কনে পক্ষ • পাত্র পরিবার"
-            parentsText="পিতা: শ্রী অচিন্ত্য পাত্র ও মা: শ্রীমতী কাকলী মুখোপাধ্যায়"
+            parentsText="পিতা: শ্রী অচিন্ত্য পাত্র ও মা: শ্রীমতী কাকলী পাত্র"
             locationText="গঙ্গাধারপুর, পাঁচলা, হাওড়া"
             specialNote="চন্দনের ফোঁটা, আলতা রাঙা পা আর বেনারসির সাজে শুরু হচ্ছে আমাদের ঘরের মেয়ের নতুন অধ্যায়।"
             heroImage="/images/somadi.jpg"
