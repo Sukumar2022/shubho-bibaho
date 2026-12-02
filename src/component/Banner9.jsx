@@ -8,7 +8,7 @@ const FLOATING_PETALS = [
   { left: "72%", delay: 2.1, duration: 8.6, size: 10 },
   { left: "88%", delay: 1.1, duration: 9.2, size: 11 },
 ];
-const inviteUrl = "https://your-project.vercel.app";
+const inviteUrl = "https://shubho-bibaho-gamma.vercel.app/";
 const shareText = encodeURIComponent(
   `মৃণাল ও সোমার শুভ বিবাহ ও প্রীতিভোজের সাদর আমন্ত্রণ রইল। বিস্তারিত দেখতে ও কিউআর কোড/লিংক খুলুন:\n${inviteUrl}`,
 );
