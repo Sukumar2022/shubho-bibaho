@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+
+@layer base {
+  body {
+    background-color: #faf5ec;
+    color: #1f1716;
+    font-family: "Noto Serif Bengali", system-ui, sans-serif;
+  }
+
+  .font-editorial {
+    font-family: "Cormorant Garamond", "Noto Serif Bengali", serif;
+  }
+}
+
+font-bengali-display {
+  font-family: "Galada", "Hind Siliguri", cursive;
+}
