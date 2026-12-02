@@ -136,7 +136,6 @@ export default function App() {
                 heading: "দিনক্ষণ",
                 biyeTitle: "শুভ বিবাহ",
                 biyeDate: "রবিবার, ২৬শে অগ্রহায়ণ ১৪৩৩",
-                biyeLagna: "লগ্ন রাত ৮টা ১২ মিনিট",
                 biyeVenueLabel: "স্থান",
                 biyeVenue: "গঙ্গাধারপুর, পাঁচলা, হাওড়া",
                 boubhatTitle: "প্রীতিভোজ (বৌভাত)",
