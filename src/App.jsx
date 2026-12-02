@@ -138,7 +138,7 @@ export default function App() {
                 biyeDate: "রবিবার, ২৬শে অগ্রহায়ণ ১৪৩৩",
                 biyeLagna: "লগ্ন রাত ৮টা ১২ মিনিট",
                 biyeVenueLabel: "স্থান",
-                biyeVenue: "রজনীগন্ধা ভবন, বেহালা, কলকাতা",
+                biyeVenue: "গঙ্গাধারপুর, পাঁচলা, হাওড়া",
                 boubhatTitle: "প্রীতিভোজ (বৌভাত)",
                 boubhatDate: "মঙ্গলবার, ২৮শে অগ্রহায়ণ ১৪৩৩",
                 boubhatTime: "রাত ৮টা থেকে",
