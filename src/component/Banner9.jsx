@@ -8,11 +8,15 @@ const FLOATING_PETALS = [
   { left: "72%", delay: 2.1, duration: 8.6, size: 10 },
   { left: "88%", delay: 1.1, duration: 9.2, size: 11 },
 ];
+
+// 1. Change live site URL or WhatsApp message here
 const inviteUrl = "https://shubho-bibaho-gamma.vercel.app/";
 const shareText = encodeURIComponent(
   `মৃণাল ও সোমার শুভ বিবাহ ও প্রীতিভোজের সাদর আমন্ত্রণ রইল। বিস্তারিত দেখতে ও কিউআর কোড/লিংক খুলুন:\n${inviteUrl}`,
 );
 const whatsappShareUrl = `https://wa.me/?text=${shareText}`;
+
+// 2. Change default banner text here (or pass as props in App.jsx)
 export default function Banner9({
   eyebrow = "সবিনয় অনুরোধ",
   heading = "অবশ্যই আসবেন",
@@ -160,30 +164,35 @@ export default function Banner9({
         </div>
       </motion.div>
 
-      {/* Bottom Footer Note */}
-      <div className="relative z-20 text-center text-xs text-[#6E5148] flex items-center justify-center gap-2">
-        <MapPin className="w-3.5 h-3.5 text-[#9E1B24]" />
-        <span>শুভ বিবাহ ও প্রীতিভোজ • সাদর আমন্ত্রণ</span>
-        <span> 🎁 from Sukumar</span>
-      </div>
-      <div className="mt-6 flex flex-col items-center">
-        <img
-          src="/images/invite-qr.png"
-          alt="নিমন্ত্রণপত্রের কিউআর কোড"
-          className="w-28 h-28 rounded-xl border border-[#D4A338]/70 bg-white p-2 shadow-sm"
-        />
-        <span className="mt-2 text-xs text-[#6E4E46]">
-          মোবাইলে স্ক্যান করে শেয়ার করুন
-        </span>
+      {/* Bottom Footer & Share Section */}
+      <div className="relative z-20 mt-8 flex flex-col items-center gap-4">
+        <div className="text-center text-xs text-[#6E5148] flex flex-wrap items-center justify-center gap-2">
+          <MapPin className="w-3.5 h-3.5 text-[#9E1B24]" />
+          <span>শুভ বিবাহ ও প্রীতিভোজ • সাদর আমন্ত্রণ</span>
+          {/* 3. Change footer credit here */}
+          <span>🎁 from Sukumar</span>
+        </div>
 
-        <a
-          href={whatsappShareUrl}
-          target="_blank"
-          rel="noreferrer"
-          className="mt-3 inline-flex items-center gap-2 rounded-full bg-[#1F8A4C] px-4 py-2 text-xs sm:text-sm font-semibold text-white shadow-sm hover:bg-[#176B3B] transition-colors"
-        >
-          <span>হোয়াটসঅ্যাপে শেয়ার করুন</span>
-        </a>
+        <div className="flex flex-col items-center">
+          {/* 4. Change QR image path or WhatsApp button text/style here */}
+          <img
+            src="/images/invite-qr.png"
+            alt="নিমন্ত্রণপত্রের কিউআর কোড"
+            className="w-28 h-28 rounded-xl border border-[#D4A338]/70 bg-white p-2 shadow-sm"
+          />
+          <span className="mt-2 text-xs text-[#6E4E46]">
+            মোবাইলে স্ক্যান করে শেয়ার করুন
+          </span>
+
+          <a
+            href={whatsappShareUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-3 inline-flex items-center gap-2 rounded-full bg-[#1F8A4C] px-4 py-2 text-xs sm:text-sm font-semibold text-white shadow-sm hover:bg-[#176B3B] transition-colors"
+          >
+            <span>হোয়াটসঅ্যাপে শেয়ার করুন</span>
+          </a>
+        </div>
       </div>
     </section>
   );
