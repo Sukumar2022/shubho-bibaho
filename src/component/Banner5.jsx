@@ -47,7 +47,7 @@ export default function Banner5({
     salutation: "কল্যাণীয়া",
     name: "সোমা",
     father: "শ্রী অচিন্ত্য পাত্র",
-    mother: "শ্রীমতী কাকলী মুখোপাধ্যায়",
+    mother: "শ্রীমতী কাকলী পাত্র",
     address: "গঙ্গাধারপুর, পাঁচলা, হাওড়া",
     image: "/images/bride-family.png",
     label: "কনেপক্ষ",
